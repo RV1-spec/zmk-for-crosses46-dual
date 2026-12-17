@@ -11,34 +11,33 @@
         default_layer {
             display-name = "Base";
             bindings = <
-                &kp TILDE &kp N1 &kp N2 &kp N3 &kp N4 &kp N5   &kp N6 &kp N7  &kp N8     &kp N9   &kp N0    &kp ESC
-                &kp TAB   &kp Q  &kp W  &kp E  &kp R  &kp T    &kp Y &kp U  &kp I     &kp O   &kp P    &kp BSPC
-                &kp LSHFT &kp A  &kp S  &kp D  &kp F  &kp G    &kp H &kp J  &kp K     &kp L   &kp SEMI &kp SQT
-                &kp LCTRL &kp Z  &kp X  &kp C  &kp V  &kp B    &kp N &kp M  &kp COMMA &kp DOT &kp FSLH &kp RET
-                            &kp LGUI &mo 1 &mo 3   &kp SPACE &mo 2 &kp RALT
+                &kp GRAVE  &kp N1     &kp N2     &kp N3     &kp N4     &kp N5      &kp N6     &kp N7     &kp N8     &kp N9     &kp N0     &kp ESC
+                &kp TAB    &kp Q      &kp W      &kp E      &kp R      &kp T       &kp Y      &kp U      &kp I      &kp O      &kp P      &kp BSPC
+                &kp LSHFT  &kp A      &kp S      &kp D      &kp F      &kp G       &kp H      &kp J      &kp K      &kp L      &kp SEMI   &kp RET
+                &kp LCTRL  &kp Z      &kp X      &kp C      &kp V      &kp B       &kp N      &kp M      &kp COMMA  &kp DOT    &kp FSLH   &kp SQT
+                                                 &kp LGUI   &mo 1      &mo 2       &kp SPACE  &mo 4      &kp RALT
             >;
         };
 
-        lower_layer {
-            display-name = "Lower";
+        fn_layer {
+            display-name = "Fn / Mouse keys / Nav";
             bindings = <
-                &kp TILDE &kp F1 &kp F2 &kp F3 &kp F4 &kp F5   &kp F6 &kp F7  &kp F8     &kp F9   &kp F10    &kp ESC
-                &kp TAB    &kp N1       &kp N2       &kp N3       &kp N4       &kp N5         &kp N6   &kp N7   &kp UP &kp N9    &kp N0 &kp BSPC
-                &bt BT_CLR &bt BT_SEL 0 &bt BT_SEL 1 &bt BT_SEL 2 &bt BT_SEL 3 &bt BT_SEL 4   &trans &kp LEFT &kp DOWN &kp RIGHT &trans &trans
-                &kp LSHFT  &trans       &trans       &trans       &trans       &trans         &trans   &trans   &trans &trans    &trans &trans
-                                            &kp LGUI     &trans       &mo 3      &kp SPACE  &trans   &kp RALT
-
+                &kp BSPC         &kp F1           &kp F2           &kp F3           &kp F4           &kp F5            &kp F6           &kp PG_UP        &kp F8           &kp PG_DN        &kp F10          &kp F11
+                &mkp RCLK        &mkp LCLK        &trans           &mmv MOVE_UP     &trans           &trans            &none            &kp HOME         &kp UP           &kp END          &kp SQT          &kp F12
+                &trans           &mo 5            &mmv MOVE_LEFT   &mmv MOVE_DOWN   &mmv MOVE_RIGHT  &kp C_VOL_UP      &none            &kp LEFT         &kp DOWN         &kp RIGHT        &kp LBKT         &kp RBKT
+                &trans           &trans           &mkp RCLK        &trans           &mkp LCLK        &trans            &trans           &kp MINUS        &kp EQUAL        &trans           &trans           &trans
+                                                                   &trans           &trans           &mo 7             &none            &none            &none
             >;
         };
 
-        raise_layer {
-            display-name = "Raise";
+        sym_layer {
+            display-name = "Symbols / Numpad";
             bindings = <
-                &kp TILDE &kp N1 &kp N2 &kp N3 &kp N4 &kp N5   &kp N6 &kp N7  &kp N8     &kp N9   &kp N0    &kp ESC
-                &kp  TAB  &kp EXCL &kp AT &kp HASH &kp DLLR &kp PRCNT   &kp CARET &kp AMPS  &kp KP_MULTIPLY &kp LPAR &kp RPAR &kp BSPC
-                &kp LCTRL &kp C_PREV   &kp C_PLAY &kp C_NEXT   &kp C_VOL_DN   &kp C_VOL_UP      &kp MINUS &kp EQUAL &kp LBKT        &kp RBKT &kp BSLH &kp GRAVE
-                &kp LSHFT &trans   &trans &trans   &trans   &trans      &kp UNDER &kp PLUS  &kp LBRC        &kp RBRC &kp PIPE &kp TILDE
-                                       &kp LGUI &trans   &mo 3   &kp SPACE   &trans    &kp RALT
+                &trans        &kp F1        &kp F2        &kp F3        &kp F4        &kp F5         &trans        &trans        &trans        &trans        &trans        &trans
+                &trans        &kp ESC       &kp CAPS      &kp MINUS     &kp EQUAL     &kp BSPC       &trans        &trans        &trans        &trans        &trans        &trans
+                &trans        &kp LALT      &kp LSHFT     &kp TAB       &kp KP_PLUS   &kp KP_MINUS   &trans        &trans        &trans        &trans        &trans        &kp SQT
+                &trans        &kp LCTRL     &kp BSLH      &kp LBKT      &kp RBKT      &trans         &trans        &trans        &trans        &trans        &trans        &trans
+                                                          &trans        &mo 7         &trans         &kp LCTRL     &kp LSHFT     &trans
             >;
         };
 
@@ -50,6 +49,50 @@
                 &trans         &trans     &mkp RCLK  &mkp MCLK  &mkp LCLK  &trans     &trans       &trans     &trans       &trans       &trans       &trans
                 &trans         &trans     &trans     &trans     &trans     &trans     &studio_unlock       &trans     &trans       &trans       &trans       &trans
                                                      &trans     &trans     &trans     &trans       &trans     &trans     
+            >;
+        };
+
+        media_layer {
+            display-name = "Media";
+            bindings = <
+                &tog 6        &kp F1        &kp F2        &kp F3        &kp F4        &kp F5         &trans        &trans        &trans        &trans        &trans        &trans
+                &kp CAPS      &trans        &trans        &trans        &trans        &trans         &trans        &trans        &trans        &trans        &trans        &kp DEL
+                &trans        &kp C_PREV    &kp C_PLAY    &kp C_NEXT    &kp C_VOL_DN  &kp C_VOL_UP   &kp MINUS     &kp EQUAL     &kp LBKT      &kp RBKT      &kp BSLH      &kp SQT
+                &trans        &trans        &trans        &trans        &trans        &trans         &trans        &trans        &trans        &trans        &kp BSLH      &kp GRAVE
+                                                          &trans        &trans        &trans         &trans        &trans        &trans
+            >;
+        };
+
+        scroll_layer {
+            display-name = "Scroll / Zoom";
+            bindings = <
+                &trans           &trans           &trans           &trans           &trans           &trans            &trans           &trans           &trans           &trans           &trans           &trans
+                &trans           &trans           &trans           &msc SCRL_UP     &kp LCTRL        &trans            &trans           &trans           &trans           &trans           &trans           &trans
+                &trans           &trans           &msc SCRL_LEFT   &msc SCRL_DOWN   &msc SCRL_RIGHT  &trans            &trans           &trans           &trans           &trans           &trans           &trans
+                &trans           &trans           &trans           &trans           &kp LC(KP_PLUS)  &trans            &trans           &trans           &trans           &trans           &trans           &trans
+                                                                   &trans           &trans           &trans            &none            &trans           &trans
+            >;
+        };
+
+        game_layer {
+            display-name = "Gaming";
+            bindings = <
+                &kp ESC    &kp N1     &kp N2     &kp N3     &kp N4     &kp N5      &kp N6     &kp N7     &kp N8     &kp N9     &kp N0     &trans
+                &trans     &kp Q      &kp W      &kp E      &kp R      &kp T       &kp Y      &kp U      &kp I      &kp O      &trans     &trans
+                &trans     &kp A      &kp S      &kp D      &kp F      &kp G       &kp H      &kp J      &kp K      &kp L      &kp SEMI   &trans
+                &trans     &kp Z      &kp X      &kp C      &kp V      &kp B       &kp N      &kp M      &kp COMMA  &kp DOT    &kp FSLH   &trans
+                                                 &none      &none      &kp SPACE   &trans     &tog 6     &trans
+            >;
+        };
+
+        ahk_layer {
+            display-name = "F13-F24 (AHK) + Bluetooth";
+            bindings = <
+                &trans        &kp F13       &kp F14       &kp F15       &kp F16       &kp F17        &kp F18       &kp F19       &kp F20       &kp F21       &kp F22       &trans
+                &trans        &trans        &trans        &trans        &kp F23       &trans         &trans        &kp F20       &kp F16       &kp F21       &trans        &trans
+                &trans        &trans        &trans        &kp F19       &kp F22       &trans         &trans        &kp F13       &kp F14       &kp F15       &trans        &trans
+                &bt BT_CLR    &bt BT_SEL 0  &bt BT_SEL 1  &bt BT_SEL 2  &bt BT_SEL 3  &bt BT_SEL 4   &trans        &kp F18       &kp F17       &trans        &trans        &trans
+                                                          &trans        &trans        &trans         &kp LCTRL     &kp LSHFT     &trans
             >;
         };
     };
